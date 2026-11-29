@@ -5,7 +5,7 @@ and every host on the **Push allowlist** (`GRASP_SERVERS_FOR_PUSHING`). Hide bar
 IP mirrors and random third-party GRASP hosts.
 
 **Do not** collapse to “primary only” when primary is present — that hid
-shakespeare / gitnostr / ngit even though Push advertises them (fixed Aug 2026).
+shakespeare / gitnostr.com / ngit even though Push advertises them (fixed Aug 2026).
 
 If you inject `isGraspDomainForPushing`, pass the **production push list** (`git.gittr.space`, ngit, gitnostr.com, shakespeare — **not** `relay.gittr.space`). The relay hostname is wss only; advertising it as a clone host 404s on git fetch.
 

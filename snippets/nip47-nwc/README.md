@@ -10,7 +10,7 @@ Code snippets for **Lightning payments over Nostr** using **NIP-47** (`nostr+wal
 - [gittr `NIPS_AND_EVENT_KINDS.md` § NIP-47](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=docs/NIPS_AND_EVENT_KINDS.md&branch=main)
 - Production: `ui/src/lib/payments/nwc-balance.ts`, `nwc-connection-test.ts`, `ui/src/components/ui/payment-qr.tsx`, Settings → Account
 
-**Not in scope:** the **gitnostr bridge** does not speak NWC. Payments stay **browser ↔ wallet relay**.
+**Not in scope:** the **gittr-git-bridge** does not speak NWC. Payments stay **browser ↔ wallet relay**.
 
 ---
 

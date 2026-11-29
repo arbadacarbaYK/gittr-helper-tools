@@ -6,7 +6,7 @@
 
 Production **code snippets** from [gittr.space](https://gittr.space) for developers and coding agents building Nostr-native Git clients. Copy a folder, read its README, adapt URLs and relay lists for your app. Source: [gittr on gittr.space](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?branch=main).
 
-Clone and git: **`git.gittr.space`**. Nostr relay: **`relay.gittr.space`** (`wss://`). Pages blobs: [gittr-blossom](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-blossom?branch=master) at **`blossom.gittr.space`**. SSH is laptop git to the bridge; **gittr-mcp uses HTTPS + nsec**. The bridge keeps a bare repo when `clone[]` includes `git.gittr.space` — gittr [SETUP_INSTRUCTIONS.md](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=docs/SETUP_INSTRUCTIONS.md&branch=main) / [gitnostr](https://github.com/arbadacarbaYK/gitnostr). Code-tab fetch map: [`snippets/file-fetching`](./snippets/file-fetching).
+Clone and git: **`git.gittr.space`**. Nostr relay: **`relay.gittr.space`** (`wss://`). Pages blobs: [gittr-blossom](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-blossom?branch=master) at **`blossom.gittr.space`**. SSH is laptop git to the bridge; **gittr-mcp uses HTTPS + nsec**. The bridge keeps a bare repo when `clone[]` includes `git.gittr.space` — gittr [SETUP_INSTRUCTIONS.md](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=docs/SETUP_INSTRUCTIONS.md&branch=main) / [gittr-git-bridge](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge?branch=main). Code-tab fetch map: [`snippets/file-fetching`](./snippets/file-fetching).
 
 Do not commit secrets into examples; use placeholders in `.env.example`.
 
@@ -67,7 +67,7 @@ Do not commit secrets into examples; use placeholders in `.env.example`.
 - [WOT.md](https://github.com/arbadacarbaYK/gittr/blob/main/docs/WOT.md) — gittr's badges. Hop distance is [Leon Acosta](https://github.com/leonacostaok)’s [extension](https://github.com/nostr-wot/nostr-wot-extension) and [oracle](https://github.com/nostr-wot/nostr-wot-oracle)
 - [NIP46_REMOTE_SIGNER_INTEGRATION.md](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=docs/NIP46_REMOTE_SIGNER_INTEGRATION.md&branch=main)
 - [NWC_IMPLEMENTATION_NOTES.md](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=ui/NWC_IMPLEMENTATION_NOTES.md&branch=main)
-- [gitnostr bridge docs](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gitnostr?branch=main)
+- [gittr-git-bridge docs](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge?branch=main)
 
 ## License
 

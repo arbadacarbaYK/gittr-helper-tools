@@ -25,7 +25,7 @@ Full timeline, hosts, and README/openFile order: gittr [FILE_FETCHING_INSIGHTS.m
 
 `parseGitSource` and `isGenericHttpsGitRemoteUrl` match `git-source-fetcher.ts` (`htree://` is Iris Hashtree, not HTTPS git). Pass injectable `knownGraspDomains`.
 
-Star / Watch / Refetch / Commits use the **same** 30617 as the file list (`resolveLiveRepoAnnouncement`). Sidebar clone list: [`filter-display-clone-urls`](../filter-display-clone-urls/). Bridge disk layout: gitnostr `docs/file-fetch-flow.md`.
+Star / Watch / Refetch / Commits use the **same** 30617 as the file list (`resolveLiveRepoAnnouncement`). Sidebar clone list: [`filter-display-clone-urls`](../filter-display-clone-urls/). Bridge disk layout: [gittr-git-bridge](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge?branch=main) `docs/file-fetch-flow.md`.
 
 ## Tests (in the gittr / gittr-mcp checkouts)
 
