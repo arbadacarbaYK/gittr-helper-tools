@@ -347,11 +347,8 @@
                 <button class="copy" type="button" data-copy="code-grasp">Copy</button>
               </div>
               <pre id="code-grasp"><code>export const GRASP_SERVERS_FOR_PUSHING = [
-  "git.gittr.space",   // git bytes for gittr
-  "relay.ngit.dev",
-  "gitnostr.com",
-  "ngit.danconwaydev.com",
-  "git.shakespeare.diy",
+  "git.gittr.space",   // git bytes for gittr — list this first
+  // the other public git hosts the website Push already includes
 ];
 
 // NOT a clone host:
@@ -486,7 +483,7 @@ const isGrasp = isGraspServer("wss://relay.ngit.dev");
 // Optional pin hosts (first success wins):
 //   blossom.primal.net
 //   blossom.ditto.pub
-//   haven.danconwaydev.com
+//   one more public Blossom host on the server allowlist
 // blossom.gittr.space is Pages-only. Keep APKs out.</code></pre>
             </div>
           </article>

@@ -118,7 +118,7 @@ Wrong mental model (breaks Amber / QR): treating `nostrconnect` host as the sign
 
 ## QR / pairing relays (`getNip46PairingRelays`)
 
-**Never put git-only hosts in NIP-46 URIs.** `git.gittr.space` is not a Nostr relay. Hosts such as `relay.ngit.dev`, `gitnostr.com`, and `ngit-relay.nostrver.se` accept NIP-34 / forge traffic and often **reject** kind `24133`. Amber shows: *"Event must reference an accepted repository or accepted event"*.
+**Never put git-only hosts in NIP-46 URIs.** `git.gittr.space` is not a Nostr relay. Git hosts that only speak NIP-34 often **reject** kind `24133`. Amber shows: *"Event must reference an accepted repository or accepted event"*.
 
 **`wss://relay.gittr.space` does accept ephemeral kind `24133`.** Keep it when the bunker link or Amber’s relay screen lists it. It is a bunker relay, not a clone URL.
 

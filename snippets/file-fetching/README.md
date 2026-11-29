@@ -54,9 +54,8 @@ import { parseGitSource } from './git-source-parser';
 
 const knownGraspDomains = [
   'git.gittr.space',
-  'relay.ngit.dev',
-  'gitnostr.com',
   'relay.gittr.space', // wss relay — classify tags that still mention it; clone URLs use git.gittr.space
+  // other public git hosts the website Push already treats as nostr-git
 ];
 
 const source = parseGitSource('https://github.com/user/repo.git', knownGraspDomains);

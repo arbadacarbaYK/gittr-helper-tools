@@ -40,7 +40,7 @@ Pin hosts gittr will use (in order). First success wins. **`blossom.gittr.space`
 
 - `https://blossom.primal.net`
 - `https://blossom.ditto.pub`
-- `https://haven.danconwaydev.com`
+- one more public Blossom host on the server allowlist
 
 ## Pin protocol (BUD-01 / BUD-11)
 
