@@ -28,6 +28,7 @@ Do not commit secrets into examples; use placeholders in `.env.example`.
 | [`snippets/nip25-stars-nip51-following/`](./snippets/nip25-stars-nip51-following) | **Star** (NIP-25) + **Watch** (NIP-51 kind `10018`) |
 | [`snippets/nip34-issue-bounties/`](./snippets/nip34-issue-bounties) | Bounties **offer / take** (kind `9806` + LNURL-withdraw) |
 | [`snippets/nip5a-gittr-pages/`](./snippets/nip5a-gittr-pages) | **Make a Page** — NIP-5A named sites (`35128` + Pages Blossom) |
+| [`snippets/nip1b-network-abuse/`](./snippets/nip1b-network-abuse) | **Relay IP block → draft NIP-1B** kind `31984` (not the Pages pubkey mute list) |
 | [`snippets/nip82-software-announce/`](./snippets/nip82-software-announce) | **Announce app** — NIP-82 (`32267` / `30063` / `3063`) + optional public Blossom pin |
 | [`snippets/markdown-media-handling/`](./snippets/markdown-media-handling) | Markdown images, embeds, relative links (`markdown-anchor.ts`) |
 | [`snippets/nip-c0-code-snippets/`](./snippets/nip-c0-code-snippets) | NIP-C0 kind `1337` events + renderer |
@@ -44,6 +45,7 @@ Do not commit secrets into examples; use placeholders in `.env.example`.
 | Watch a repo | [`nip25-stars-nip51-following`](./snippets/nip25-stars-nip51-following) (kind `10018`) |
 | Offer / take bounty | [`nip34-issue-bounties`](./snippets/nip34-issue-bounties) |
 | Make a Page | [`nip5a-gittr-pages`](./snippets/nip5a-gittr-pages) |
+| Relay publishes a blocked address | [`nip1b-network-abuse`](./snippets/nip1b-network-abuse) (kind `31984`, draft) |
 | Announce app (NIP-82 / Zapstore) | [`nip82-software-announce`](./snippets/nip82-software-announce) |
 | Push: docs links + private repo | Same `30617` announce — [`nip34-repository-events`](./snippets/nip34-repository-events) (no extra snapshot) |
 | Push: pay-to-push | [`nip34-push-paywall`](./snippets/nip34-push-paywall) |
