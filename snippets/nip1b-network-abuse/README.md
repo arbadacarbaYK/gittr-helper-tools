@@ -31,6 +31,8 @@ Trust reports from relays you chose. Anyone can publish a kind `31984` about any
 
 ## How gittr acts on a report
 
+The website’s crawler handling is mostly not an address list. One named crawler is slowed down. One network that pretended to be several famous crawlers while asking for secret files is denied in nginx, and that network is published here as a block (`rest` `*`) with the paths it tried. Famous crawler names are not copied into the report, because a reader might then block the real crawler. A `*` block is a signal. The relay does not refuse every address inside it.
+
 The relay does not ban an address just because a report exists.
 
 It refuses the address for a while only when the label is password-guessing, an exploit, a CVE, or a denial of service. A scan or a crawl is ignored. A whole network block and a Tor or VPN exit are ignored. A report this relay signed itself is enough. A report from someone else counts only if that person is on the server’s trust list, and two different trusted people name the same full address. The refusal ends when the report expires, and never lasts more than 7 days. Replacing the report with an empty one lifts it on the next check.
