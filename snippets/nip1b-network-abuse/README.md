@@ -4,6 +4,8 @@ When the gittr relay refuses an IP address, it also publishes a short signed not
 
 This is **not** the Pages mute list. Pages and the website hide **people** (Nostr pubkeys) with a kind `10000` mute list. This note is about **network addresses** that hit the relay.
 
+The real address list is not in git. The relay keeps it in `$DATA_PATH/settings.json` on the server (`blocked_ips`). Examples below use documentation ranges only (`203.0.113.0/24`, `198.51.100.0/24`, `2001:db8::/32`).
+
 ## What gets published
 
 The relay key signs one replaceable event per UTC day and per kind of problem. A password-guessing run and a named CVE on the same day are two events.
