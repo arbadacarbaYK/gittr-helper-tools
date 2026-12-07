@@ -29,6 +29,12 @@ On `wss://relay.gittr.space`, ask for kind `31984` from the relay’s own key. T
 
 Trust reports from relays you chose. Anyone can publish a kind `31984` about any address.
 
+## How gittr acts on a report
+
+The relay does not ban an address just because a report exists.
+
+It refuses the address for a while only when the label is password-guessing, an exploit, a CVE, or a denial of service. A scan or a crawl is ignored. A whole network block and a Tor or VPN exit are ignored. A report this relay signed itself is enough. A report from someone else counts only if that person is on the server’s trust list, and two different trusted people name the same full address. The refusal ends when the report expires, and never lasts more than 7 days. Replacing the report with an empty one lifts it on the next check.
+
 ## Copy
 
 `abuse-report.ts` builds the same tags the relay builds. You still sign and send the event yourself.
